@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1420000000,
+    "interestingFact": "India is the world’s largest democracy and the birthplace of chess."
+  },
+  {
+    "id": 2,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": 339000000,
+    "interestingFact": "The U.S. has the world’s largest economy by nominal GDP."
+  },
+  {
+    "id": 3,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125000000,
+    "interestingFact": "Japan has more than 6,800 islands and the world’s oldest continuous monarchy."
+  },
+  {
+    "id": 4,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": 216000000,
+    "interestingFact": "Brazil is home to the Amazon Rainforest, which produces 20% of the world’s oxygen."
+  },
+  {
+    "id": 5,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26000000,
+    "interestingFact": "Australia is the only continent covered by a single country."
+  },
+  {
+    "id": 6,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 67000000,
+    "interestingFact": "The Eiffel Tower was originally meant to be a temporary structure for the 1889 World’s Fair."
+  },
+  {
+    "id": 7,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 39000000,
+    "interestingFact": "Canada has the longest coastline in the world."
+  },
+  {
+    "id": 8,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": 1410000000,
+    "interestingFact": "The Great Wall of China is the longest man-made structure in the world."
+  },
+  {
+    "id": 9,
+    "countryName": "South Africa",
+    "capital": "Pretoria",
+    "population": 61000000,
+    "interestingFact": "South Africa has three capitals: Pretoria, Cape Town, and Bloemfontein."
+  },
+  {
+    "id": 10,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 84000000,
+    "interestingFact": "Germany is known for its engineering and is home to the world’s largest car producers."
+  }
+]
